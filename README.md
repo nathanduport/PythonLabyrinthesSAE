@@ -16,4 +16,5 @@
 
 
 - Fonction `remove_wall` rédigée et fonctionnelle.
-- Fonction `rget_all_walls` rédigée  et fonctionnelle.
+- Fonction `get_all_walls` rédigée  et fonctionnelle.
+- Fonction `get_contiguous_cells` rédigée  et fonctionnelle, ajout également de get_walls_valid qui permet d'avoir toutes les cases valides dans un plateau
