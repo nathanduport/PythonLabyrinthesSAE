@@ -6,7 +6,7 @@
 
 - Vous pourrez constater des commits réguliers, entre chaque question si possible, sauf oubli de ma part
 - Le projet est à ouvrir sur un notebook jupyter, son nom est `SAE-S2-Laby`, sur lequel je vais travailler la lisibilité avec le markdown
-- Lien du git : [SAE-S2-Labyrinthes](https://iut-info.univ-reims.fr/gitlab/dupo0111/sae-s2-labyrinth
+- Lien du git : [SAE-S2-Labyrinthes](https://iut-info.univ-reims.fr/gitlab/dupo0111/sae-s2-labyrinth)
 
 
 
@@ -21,3 +21,6 @@
 - Fonction `get_reachable_cells` rédigée et fonctionnelle, ajout également de is_wall qui permet de savoir s'il y a un mur entre 2 sommets (plus de détails dans le ipnyb)
 
 ## 5️⃣ ~ Génération
+
+### 5.1 Arbre Binaire
+- Fonction `gen_btree` rédigée et fonctionelle, ajout également de cell_nord / sud / est / ouest qui permettent d'avoir la cellule à la direction souhaité par rapport à la cellul passée en paramètre.
