@@ -1,7 +1,7 @@
 # 🧩 SAE S2 Labyrinthes 🧩
-## Groupe : Nathan Duport et c'est tout
+# Groupe : Nathan Duport et c'est tout
 
----
+
 
 ## 📌 ~ Points importants
 
@@ -9,7 +9,7 @@
 - Le projet est à ouvrir sur un notebook jupyter, son nom est `SAE-S2-Laby`, sur lequel je vais travailler la lisibilité avec le markdown
 - Lien du git : https://iut-info.univ-reims.fr/gitlab/dupo0111/sae-s2-labyrinthes.git
 
----
+
 
 ## 4️⃣ ~ Manipulation de labyrinthes
 
