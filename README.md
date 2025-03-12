@@ -1,6 +1,5 @@
 # 🧩 SAE S2 Labyrinthes 🧩
-# Groupe : Nathan Duport et c'est tout
-
+## Groupe : Nathan Duport et c'est tout
 
 
 ## 📌 ~ Points importants
@@ -16,5 +15,5 @@
 ### Les fonctions seront écrites et testées dans la classe Maze et seront réécrites selon la suite logique de la SAE
 
 
-- Fonction `remove_wall` rédigée (dans la classe Maze pour pouvoir l'effectuer et réécrite selon la 
-suite logique de la SAE) et fonctionnelle.
+- Fonction `remove_wall` rédigée et fonctionnelle.
+- Fonction `rget_all_walls` rédigée  et fonctionnelle.
