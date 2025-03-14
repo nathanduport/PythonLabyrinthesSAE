@@ -25,3 +25,4 @@
 - Fonction `gen_btree` rédigée et fonctionnelle, ajout également de cell_nord / sud / est / ouest qui permettent d'avoir la cellule à la direction souhaité par rapport à la cellule passée en paramètre.
 - Fonction `gen_sidewinder` rédigée et fonctionnelle.
 - Fonction `gen_fusion` rédigée et fonctionnelle.
+- Fonction `gen_exhaustive` rédigée et fonctionnelle
