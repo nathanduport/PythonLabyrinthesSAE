@@ -26,3 +26,4 @@
 - Fonction `gen_sidewinder` rédigée et fonctionnelle.
 - Fonction `gen_fusion` rédigée et fonctionnelle.
 - Fonction `gen_exhaustive` rédigée et fonctionnelle
+- Fonction `gen_wilson` pas vraiment rédigée et fonctionnelle
