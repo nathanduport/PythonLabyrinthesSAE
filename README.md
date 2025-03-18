@@ -29,7 +29,9 @@
 - Fonction `gen_wilson` pas loin de réussir mais ne marche pas vraiment
 
 ## 6️⃣ ~ Résolution
-- Fonction `solve_dfs` en construction
+- Fonction `solve_dfs` rédigée et fonctionnelle
+- Fonction `solve_bfs` à rédiger
+- Fonction `main droite` à rédiger mais 5 piments
 
 
 
