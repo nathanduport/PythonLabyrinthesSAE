@@ -30,8 +30,11 @@
 
 ## 6️⃣ ~ Résolution
 - Fonction `solve_dfs` rédigée et fonctionnelle
-- Fonction `solve_bfs` à rédiger
+- Fonction `solve_bfs` rédigée et fonctionnelle
 - Fonction `main droite` à rédiger mais 5 piments
+
+## 7️⃣ ~ Evaluation
+
 
 
 
