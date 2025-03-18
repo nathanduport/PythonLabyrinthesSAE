@@ -28,14 +28,16 @@
 - Fonction `gen_exhaustive` rédigée et fonctionnelle
 - Fonction `gen_wilson` pas loin de réussir mais ne marche pas vraiment
 
+
 ## 6️⃣ ~ Résolution
 - Fonction `solve_dfs` rédigée et fonctionnelle
 - Fonction `solve_bfs` rédigée et fonctionnelle
 - Fonction `main droite` à rédiger mais 5 piments
 
+
 ## 7️⃣ ~ Evaluation
-
-
-
-
+- Fonction `distance_geo` rédigée et fonctionnelle
+- Fonction `distance_man` ) rédiger
+- Fonction `worst_path_len()` à rédiger
+- Fonction `dead_end_number()` à rédiger
 
