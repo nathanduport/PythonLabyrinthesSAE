@@ -37,7 +37,7 @@
 
 ## 7️⃣ ~ Evaluation
 - Fonction `distance_geo` rédigée et fonctionnelle
-- Fonction `distance_man` ) rédiger
+- Fonction `distance_man` rédigée et fonctionnelle
 - Fonction `worst_path_len()` à rédiger
 - Fonction `dead_end_number()` à rédiger
 
