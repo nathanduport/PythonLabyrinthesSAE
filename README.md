@@ -32,7 +32,7 @@
 ## 6️⃣ ~ Résolution
 - Fonction `solve_dfs` rédigée et fonctionnelle
 - Fonction `solve_bfs` rédigée et fonctionnelle
-- Fonction `main droite` à rédiger mais 5 piments
+- Fonction `main droite` pas trop loin mais ca boucle à l'infini
 
 
 ## 7️⃣ ~ Evaluation
