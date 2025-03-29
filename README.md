@@ -7,25 +7,22 @@
 - Vous pourrez constater des commits réguliers, entre chaque question si possible, sauf oubli de ma part
 - Le projet est à ouvrir sur un notebook jupyter, son nom est `SAE-S2-Laby`, sur lequel je vais travailler la lisibilité avec le markdown
 - Lien du git : [SAE-S2-Labyrinthes](https://iut-info.univ-reims.fr/gitlab/dupo0111/sae-s2-labyrinthes)
-
+- Les fonctions seront écrites et testées dans la classe Maze et seront réécrites selon la suite logique de la SAE
 
 
 ## 4️⃣ ~ Manipulation de labyrinthes
 
-### Les fonctions seront écrites et testées dans la classe Maze et seront réécrites selon la suite logique de la SAE
-
-
 - Fonction `remove_wall` rédigée et fonctionnelle.
 - Fonction `get_all_walls` rédigée  et fonctionnelle.
-- Fonction `get_contiguous_cells` rédigée  et fonctionnelle, ajout également de get_walls_valid qui permet d'avoir toutes les cases valides dans un plateau (plus de détails dans le ipnyb)
-- Fonction `get_reachable_cells` rédigée et fonctionnelle, ajout également de is_wall qui permet de savoir s'il y a un mur entre 2 sommets (plus de détails dans le ipnyb)
+- Fonction `get_contiguous_cells` rédigée  et fonctionnelle
+- Fonction `get_reachable_cells` rédigée et fonctionnelle
 
 ## 5️⃣ ~ Génération
 
-- Fonction `gen_btree` rédigée et fonctionnelle, ajout également de cell_nord / sud / est / ouest qui permettent d'avoir la cellule à la direction souhaité par rapport à la cellule passée en paramètre.
+- Fonction `gen_btree` rédigée et fonctionnelle
 - Fonction `gen_sidewinder` rédigée et fonctionnelle.
 - Fonction `gen_fusion` rédigée et fonctionnelle.
-- Fonction `gen_exhaustive` rédigée et fonctionnelle
+- Fonction `gen_exhaustive` rédigée et fonctionnelle mais étrange
 - Fonction `gen_wilson` pas loin de réussir mais ne marche pas vraiment
 
 
